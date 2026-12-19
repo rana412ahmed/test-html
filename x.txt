@@ -1,0 +1,8 @@
+GIT ONLY
+1- git init
+2- git add .
+3- git commit -m "first commit"
+4- git branch -M main
+after changes :
+1- git add . 
+2- git commit -m ""
